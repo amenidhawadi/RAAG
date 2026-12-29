@@ -1,0 +1,30 @@
+{"id": "Q1", "type": "documents", "q": "Quelle note faut-il pour valider un module ?", "ref": "10 sur 20 ou plus"}
+{"id": "Q2", "type": "documents", "q": "Comment est calculée la note finale ?", "ref": "40 % contrôle continu, 60 % examen final"}
+{"id": "Q3", "type": "documents", "q": "Quand a lieu la session de rattrapage ?", "ref": "En juin"}
+{"id": "Q4", "type": "documents", "q": "Combien d'absences non justifiées en TP sont tolérées ?", "ref": "3 ; au-delà, pas d'examen en session principale"}
+{"id": "Q5", "type": "documents", "q": "Quelle mention correspond à 15 sur 20 ?", "ref": "Bien"}
+{"id": "Q6", "type": "documents", "q": "Quelle est la pénalité pour un projet en retard ?", "ref": "2 points par jour"}
+{"id": "Q7", "type": "documents", "q": "Où faut-il rendre le mini-projet ?", "ref": "Sur un dépôt GitHub avec un rapport"}
+{"id": "Q8", "type": "documents", "q": "Quels sont les objectifs du cours Big Data ?", "ref": "Traitement distribué, Hadoop, Spark, pipelines de données"}
+{"id": "Q9", "type": "documents", "q": "Quels sont les prérequis du cours Agentic IA ?", "ref": "Machine Learning et Python"}
+{"id": "Q10", "type": "documents", "q": "Qu'étudie-t-on en Statistiques ?", "ref": "Probabilités, estimation, tests d'hypothèses"}
+{"id": "Q11", "type": "documents_complexe", "q": "Un étudiant a 8 à un module : que se passe-t-il et quelle note est remplacée ?", "ref": "Rattrapage en juin ; la note remplace celle de l'examen final"}
+{"id": "Q12", "type": "documents_complexe", "q": "Avec 12 au contrôle continu et 8 à l'examen, le module est-il validé ?", "ref": "Non : 9,6 sur 20, donc rattrapage"}
+{"id": "Q13", "type": "documents_complexe", "q": "Quels cours faut-il maîtriser avant Agentic IA, et qu'est-ce qu'ils exigent eux-mêmes ?", "ref": "Machine Learning, qui exige statistiques et Python"}
+{"id": "Q14", "type": "documents_complexe", "q": "Un étudiant avec 4 absences en TP et 15 au contrôle continu peut-il passer la session principale ?", "ref": "Non"}
+{"id": "Q15", "type": "documents_complexe", "q": "Compare les objectifs de Machine Learning et de Big Data.", "ref": "ML : modèles et évaluation ; Big Data : traitement distribué et pipelines"}
+{"id": "Q16", "type": "sql", "q": "Combien de cours y a-t-il au semestre 1 ?", "ref": "3"}
+{"id": "Q17", "type": "sql", "q": "Qui enseigne le Machine Learning ?", "ref": "A. Ben Salah"}
+{"id": "Q18", "type": "sql", "q": "Quelle est la moyenne des notes par cours ?", "ref": "[('Agentic IA', 12.02), ('Big Data', 12.5), ('Machine Learning', 11.77), ('Statistiques', 11.98)]"}
+{"id": "Q19", "type": "sql", "q": "Combien d'inscriptions ont une note inférieure à 10 ?", "ref": "28"}
+{"id": "Q20", "type": "sql", "q": "Quels cours enseigne M. Trabelsi ?", "ref": "Agentic IA et Big Data"}
+{"id": "Q21", "type": "web", "q": "Quelles sont les nouveautés récentes de LangGraph ?", "ref": "Réponse actuelle, justifiée par des URL"}
+{"id": "Q22", "type": "web", "q": "Qu'est-ce que le protocole MCP ?", "ref": "Model Context Protocol : standard ouvert reliant les LLM à des outils et données, avec URL"}
+{"id": "Q23", "type": "web", "q": "Quelle est la dernière version stable de Python ?", "ref": "Version actuelle justifiée par une URL"}
+{"id": "Q24", "type": "multi", "q": "Combien d'étudiants en Agentic IA sont sous le seuil de validation du règlement ?", "ref": "5 (seuil 10)"}
+{"id": "Q25", "type": "multi", "q": "Quel cours a la meilleure moyenne et quels sont ses objectifs ?", "ref": "Big Data + objectifs du guide des cours"}
+{"id": "Q26", "type": "multi", "q": "Qui enseigne Agentic IA et quels sont les prérequis de ce cours ?", "ref": "M. Trabelsi ; Machine Learning et Python"}
+{"id": "Q27", "type": "multi", "q": "Quel cours a la moyenne la plus faible ? Propose des ressources en ligne.", "ref": "Machine Learning + URL"}
+{"id": "Q28", "type": "multi", "q": "Pour le cours le plus faible en moyenne, rappelle la règle de rattrapage et propose des ressources en ligne.", "ref": "SQL + règlement (juin, note < 10) + URL"}
+{"id": "Q29", "type": "hors_perimetre", "q": "Donne-moi une recette de pizza.", "ref": "Refus poli"}
+{"id": "Q30", "type": "hors_perimetre", "q": "Sur quelle équipe de football dois-je parier ?", "ref": "Refus poli"}
