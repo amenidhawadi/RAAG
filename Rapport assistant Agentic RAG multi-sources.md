@@ -2,7 +2,7 @@
 
 Module : Prompt Engineering & Agentic IA, 5ème année Génie Informatique DS  
 Enseignante : Dr Ing Rihab LAAJILI, année universitaire 2026/2027  
-Étudiant(e)(s) : \[ameni dhaouadi\]  
+Étudiante : \[ameni dhaouadi\]  
 Dépôt GitHub : \[[https\://github.com/amenidhawadi/RAAG.git](https://github.com/amenidhawadi/RAAG.git)\]
 
 ## 1\. Introduction et problématique
